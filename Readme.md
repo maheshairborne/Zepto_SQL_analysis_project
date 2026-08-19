@@ -272,8 +272,3 @@ I'm **Mahesh**, an aspiring Data Analyst passionate about using data to solve bu
 ## ⭐ Project Repository
 
 If you found this project useful, feel free to **star ⭐ the repository**.
-
-
-## 📜 License
-
-This project is intended for **educational and portfolio purposes**.
